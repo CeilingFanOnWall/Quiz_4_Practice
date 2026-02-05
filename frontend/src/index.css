@@ -1,0 +1,27 @@
+main{
+  min-height: 80vh;
+}
+footer {
+  margin-top: 4.5rem;
+}
+.fas {
+  color: white;
+}
+.navbar.brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.my-brand {
+  color: white;
+}
+.card-title {
+  height: 50px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.rating span {
+  margin: 0.5rem;
+}
+
